@@ -9,9 +9,9 @@ I like turning messy data into decisions: building the pipeline, modelling the w
 
 ### Toolbox
 
-- **Data & BI:** SQL · PostgreSQL · Talend · Power BI (Power Query, DAX) · star schema modelling
+- **Data & BI:** SQL · PostgreSQL · Talend · Power BI (Power Query) · star schema modelling
 - **Python & ML:** pandas · NumPy · scikit-learn (classification, clustering, PCA) · Matplotlib / Seaborn · NetworkX
-- **Currently deepening:** time-series forecasting · deep learning with TensorFlow / Keras
+- **Currently deepening:** DAX · time-series forecasting · deep learning with TensorFlow / Keras
 - **Web:** Django · Laravel · Bootstrap
 - **Methods:** CRISP-DM · Scrum · UML
 
